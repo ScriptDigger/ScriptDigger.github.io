@@ -94,7 +94,25 @@ const data = [
             modal_media_url: ""
           }
         ]
-      },
+      }
+    ]
+  },
+   /**
+   * 
+   * 
+   * 
+   *       Free Scripts
+   * 
+   * 
+   * 
+   */
+
+  {
+    button_name: "Free Tools",
+    header_logo: "assets/images/box.png",
+    title: "Free Tools for After Effects",
+    subtitle: "Discover useful free scripts and tools to make your workflow easier.",
+    cards: [
       {
         name: "Free Screen Visuals",
         description: "Visuals For Yor Smar Screens and Video Walls. 4K Resolution, 30 Seconds Loop, 60 FPS.",
@@ -124,25 +142,7 @@ const data = [
             modal_media_url: ""
           }
         ]
-      }
-    ]
-  },
-   /**
-   * 
-   * 
-   * 
-   *       Free Scripts
-   * 
-   * 
-   * 
-   */
-
-  {
-    button_name: "Free Tools",
-    header_logo: "assets/images/box.png",
-    title: "Free Tools for After Effects",
-    subtitle: "Discover useful free scripts and tools to make your workflow easier.",
-    cards: [
+      },
       {
         name: "Property Randomizer",
         description: "Advanced Property Randomizer is an After Effects script that randomizes selected property values using Relative or Absolute modes, with axis controls for precise customization.",

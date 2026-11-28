@@ -94,6 +94,36 @@ const data = [
             modal_media_url: ""
           }
         ]
+      },
+      {
+        name: "Free Screen Visuals",
+        description: "Visuals For Yor Smar Screens and Video Walls. 4K Resolution, 30 Seconds Loop, 60 FPS.",
+        media_type: "image",
+        media_url: "assets/images/free-screen-visuals.jpg",
+        badge_text: "Free",
+        badge_color: "green-border",
+        buttons: [
+          {
+            button_text: "Read More",
+            type: "link",
+            icon: "",
+            button_color: "dark",
+            url: "https://scriptdigger.github.io/Free-Screen-Visuals/",
+            modal_title: "",
+            modal_description: "",
+            modal_media_url: ""
+          }
+          , {
+            button_text: "Watch",
+            type: "modal",
+            icon: "",
+            button_color: "purple",
+            url: "https://youtube.com/shorts/I8rkK1t5ang",
+            modal_title: "",
+            modal_description: "",
+            modal_media_url: ""
+          }
+        ]
       }
     ]
   },

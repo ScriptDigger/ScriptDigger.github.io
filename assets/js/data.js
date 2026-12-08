@@ -120,7 +120,28 @@ const data = [
         media_url: "assets/images/free-screen-visuals.jpg",
         badge_text: "Free",
         badge_color: "green-border",
-        buttons: [
+        buttons: [ 
+{
+  name: "Ease Applyer",
+  description: "Ease Applyer is an Adobe After Effects script that applies professional easing presets or custom Influence and Speed settings to selected keyframes, properties, compositions, or an entire project. It supports Bezier, Linear, and Hold interpolation for faster and more consistent animation workflows.",
+  media_type: "image",
+  media_url: "assets/products/Ease-Applyer/Ease-Applyer.jpg",
+  badge_text: "FREE",
+  badge_color: "green-border",
+  buttons: [
+    {
+      button_text: "Download",
+      type: "link",
+      icon: "",
+      button_color: "green",
+      url: "assets/products/Ease-Applyer/Ease-Applyer.jsx",
+      modal_title: "",
+      modal_description: "",
+      modal_media_url: ""
+    }
+  ]
+},
+
           {
             button_text: "Read More",
             type: "link",

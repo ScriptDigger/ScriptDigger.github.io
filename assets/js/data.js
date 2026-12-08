@@ -49,15 +49,15 @@ const helpGuide = {
 
 
 const data = [
-   /**
-   * 
-   * 
-   * 
-   *       Products
-   * 
-   * 
-   * 
-   */
+  /**
+  * 
+  * 
+  * 
+  *       Products
+  * 
+  * 
+  * 
+  */
 
   {
     button_name: "Products",
@@ -97,22 +97,41 @@ const data = [
       }
     ]
   },
-   /**
-   * 
-   * 
-   * 
-   *       Free Scripts
-   * 
-   * 
-   * 
-   */
+  /**
+  * 
+  * 
+  * 
+  *       Free Scripts
+  * 
+  * 
+  * 
+  */
 
   {
     button_name: "Free Tools",
     header_logo: "assets/images/box.png",
     title: "Free Tools for After Effects",
     subtitle: "Discover useful free scripts and tools to make your workflow easier.",
-    cards: [
+    cards: [ {
+            name: "Ease Applyer",
+            description: "Ease Applyer is an Adobe After Effects script that applies professional easing presets or custom Influence and Speed settings to selected keyframes, properties, compositions, or an entire project. It supports Bezier, Linear, and Hold interpolation for faster and more consistent animation workflows.",
+            media_type: "image",
+            media_url: "assets/products/Ease-Applyer/Ease-Applyer.jpg",
+            badge_text: "FREE",
+            badge_color: "green-border",
+            buttons: [
+              {
+                button_text: "Download",
+                type: "link",
+                icon: "",
+                button_color: "green",
+                url: "assets/products/Ease-Applyer/Ease-Applyer.jsx",
+                modal_title: "",
+                modal_description: "",
+                modal_media_url: ""
+              }
+            ]
+          },
       {
         name: "Free Screen Visuals",
         description: "Visuals For Yor Smar Screens and Video Walls. 4K Resolution, 30 Seconds Loop, 60 FPS.",
@@ -120,28 +139,8 @@ const data = [
         media_url: "assets/images/free-screen-visuals.jpg",
         badge_text: "Free",
         badge_color: "green-border",
-        buttons: [ 
-{
-  name: "Ease Applyer",
-  description: "Ease Applyer is an Adobe After Effects script that applies professional easing presets or custom Influence and Speed settings to selected keyframes, properties, compositions, or an entire project. It supports Bezier, Linear, and Hold interpolation for faster and more consistent animation workflows.",
-  media_type: "image",
-  media_url: "assets/products/Ease-Applyer/Ease-Applyer.jpg",
-  badge_text: "FREE",
-  badge_color: "green-border",
-  buttons: [
-    {
-      button_text: "Download",
-      type: "link",
-      icon: "",
-      button_color: "green",
-      url: "assets/products/Ease-Applyer/Ease-Applyer.jsx",
-      modal_title: "",
-      modal_description: "",
-      modal_media_url: ""
-    }
-  ]
-},
-
+        buttons: [
+         
           {
             button_text: "Read More",
             type: "link",
@@ -283,7 +282,7 @@ const data = [
             modal_media_url: ""
           }
         ]
-      }    ,  {
+      }, {
         name: "Selected Layer Names",
         description: "Quickly view, edit, and rename multiple selected layers in After Effects.",
         media_type: "image",
@@ -344,7 +343,7 @@ const data = [
       }
     ]
   }
-  
+
 ];
 
 

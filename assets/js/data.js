@@ -126,9 +126,19 @@ const data = [
                 icon: "",
                 button_color: "green",
                 url: "assets/products/Ease-Applyer/Ease-Applyer.jsx",
-                modal_title: "",
-                modal_description: "",
-                modal_media_url: ""
+                modal_title: "Ease Applyer - Free After Effects Script",
+                modal_description: "Watch the tutorial video to learn how to use the Ease Applyer script in Adobe After Effects.",
+                modal_media_url: "assets/products/Ease-Applyer/Ease-Applyer.mp4"
+              },
+              {
+                button_text: "Preview",
+                type: "modal",
+                icon: "",
+                button_color: "dark",
+                url: "",
+                modal_title: "Ease Applyer - Free After Effects Script",
+                modal_description: "Watch the tutorial video to learn how to use the Ease Applyer script in Adobe After Effects.",
+                modal_media_url: "assets/products/Ease-Applyer/Ease-Applyer.mp4"
               }
             ]
           },

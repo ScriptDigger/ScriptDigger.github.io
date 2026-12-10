@@ -61,7 +61,7 @@ const data = [
 
   {
     button_name: "Products",
-    header_logo: "assets/images/ae.png",
+    header_logo: "assets/images/ae.jpg",
     title: "Tools & Products for After Effects",
     subtitle: "Explore creative tools and resources designed to improve your workflow.",
     cards: [
@@ -113,6 +113,35 @@ const data = [
     title: "Free Tools for After Effects",
     subtitle: "Discover useful free scripts and tools to make your workflow easier.",
     cards: [ {
+            name: "Text Replacer",
+            description: "A simple After Effects script to find and replace text in selected layers, selected compositions, or your entire project. Save time and automate repetitive text editing.",
+            media_type: "image",
+            media_url: "assets/products/Text-Replacer/Text-Replacer.jpg",
+            badge_text: "FREE",
+            badge_color: "green-border",
+            buttons: [
+              {
+                button_text: "Download",
+                type: "link",
+                icon: "",
+                button_color: "green",
+                url: "assets/products/Text-Replacer/Text-Replacer.jsx",
+                modal_title: "Text Replacer - Free After Effects Script",
+                modal_description: "Watch the tutorial video to learn how to use the Text Replacer script in Adobe After Effects.",
+                modal_media_url: "assets/products/Text-Replacer/Text-Replacer.mp4"
+              },
+              {
+                button_text: "Preview",
+                type: "modal",
+                icon: "",
+                button_color: "dark",
+                url: "",
+                modal_title: "Text Replacer - Free After Effects Script",
+                modal_description: "Watch the tutorial video to learn how to use the Text Replacer script in Adobe After Effects.",
+                modal_media_url: "assets/products/Text-Replacer/Text-Replacer.mp4"
+              }
+            ]
+          },{
             name: "Ease Applyer",
             description: "Ease Applyer is an Adobe After Effects script that applies professional easing presets or custom Influence and Speed settings to selected keyframes, properties, compositions, or an entire project. It supports Bezier, Linear, and Hold interpolation for faster and more consistent animation workflows.",
             media_type: "image",
@@ -217,7 +246,7 @@ const data = [
         name: "Project Font Changer",
         description: "Search and replace fonts across a selected composition or the entire After Effects project.",
         media_type: "image",
-        media_url: "assets/products/Project-Font-Changer/Project-Font-Changer.png",
+        media_url: "assets/products/Project-Font-Changer/Project-Font-Changer.jpg",
         badge_text: "FREE",
         badge_color: "green-border",
         buttons: [
@@ -237,7 +266,7 @@ const data = [
         name: "Comps List Renamer",
         description: "Quickly export and edit selected After Effects project item names in a text list, then apply the new names in seconds.",
         media_type: "image",
-        media_url: "assets/products/Comps-List-Renamer/Comps-List-Renamer.png",
+        media_url: "assets/products/Comps-List-Renamer/Comps-List-Renamer.jpg",
         badge_text: "FREE",
         badge_color: "green-border",
         buttons: [
@@ -257,7 +286,7 @@ const data = [
         name: "Fix All Expression",
         description: "Refreshes expressions across all compositions and layers in an After Effects project.",
         media_type: "image",
-        media_url: "assets/products/Fix-All-Expression/Fix-All-Expression.png",
+        media_url: "assets/products/Fix-All-Expression/Fix-All-Expression.jpg",
         badge_text: "FREE",
         badge_color: "green-border",
         buttons: [
@@ -277,7 +306,7 @@ const data = [
         name: "Convert Orientation to Rotation",
         description: "Convert 3D Layer Orientation into X, Y, and Z Rotation values while preserving the original 3D direction as closely as possible.",
         media_type: "image",
-        media_url: "assets/products/Convert-Orientation-to-Rotation/Convert-Orientation-to-Rotation.png",
+        media_url: "assets/products/Convert-Orientation-to-Rotation/Convert-Orientation-to-Rotation.jpg",
         badge_text: "FREE",
         badge_color: "green-border",
         buttons: [
@@ -296,7 +325,7 @@ const data = [
         name: "Selected Layer Names",
         description: "Quickly view, edit, and rename multiple selected layers in After Effects.",
         media_type: "image",
-        media_url: "assets/products/Selected-Layer-Names/Selected-Layer-Names.png",
+        media_url: "assets/products/Selected-Layer-Names/Selected-Layer-Names.jpg",
         badge_text: "FREE",
         badge_color: "green-border",
         buttons: [

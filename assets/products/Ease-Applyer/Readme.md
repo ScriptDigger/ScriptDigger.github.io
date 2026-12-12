@@ -1,7 +1,7 @@
 # Ease Applyer
 
 Free After Effects script by [ScriptDigger](https://ScriptDigger.github.io).
-
+![Ae Script Free Download](https://ScriptDigger.github.io/assets/products/Ease-Applyer/Ease-Applyer-2.jpg)
 Ease Applyer sets the **influence** and **speed** of keyframe ease (incoming and outgoing) from a preset or from your own values, and applies it with one click to as many keyframes as you need.
 
 ## Features

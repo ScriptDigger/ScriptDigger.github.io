@@ -1,0 +1,14 @@
+{%- assign base = site.url | append: site.baseurl -%}
+{
+  "@type": "VideoObject",
+  "name": {{ page.name | append: " - video" | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "thumbnailUrl": [ {% if page.youtube %}"https://i.ytimg.com/vi/{{ page.youtube }}/hqdefault.jpg", {% endif %}"{{ base }}{{ page.image }}" ],
+  "uploadDate": "{{ page.video_date | default: page.date | date_to_xmlschema }}",
+  {%- if page.youtube %}
+  "embedUrl": "https://www.youtube.com/embed/{{ page.youtube }}",
+  "contentUrl": "https://www.youtube.com/watch?v={{ page.youtube }}"
+  {%- else %}
+  "contentUrl": "{{ base }}{{ page.video_file }}"
+  {%- endif %}
+}

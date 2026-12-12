@@ -1,0 +1,48 @@
+{%- assign item = include.item -%}
+{%- if item.external -%}
+  {%- assign href = item.url -%}
+{%- else -%}
+  {%- assign href = item.url | relative_url -%}
+{%- endif -%}
+{%- assign has_video = false -%}
+{%- if item.youtube or item.video_file %}{% assign has_video = true %}{% endif -%}
+{%- if item.video_file %}{% assign video_src = item.video_file | relative_url %}{% endif -%}
+{%- assign short = item.youtube_short | default: false -%}
+{%- capture player_attrs -%}
+  data-player data-title="{{ item.name | escape }}" data-description="{{ item.description | strip_html | escape }}"
+  {% if item.youtube %}data-youtube="{{ item.youtube }}" data-short="{{ short }}"{% else %}data-video-file="{{ video_src }}"{% endif %}
+{%- endcapture -%}
+<article class="resource-card" data-search="{{ item.name | append: ' ' | append: item.description | downcase | escape }}">
+  <div class="media-frame{% if has_video %} is-clickable{% endif %}"{% if has_video %} {{ player_attrs }} role="button" tabindex="0" aria-label="Play video: {{ item.name | escape }}"{% endif %}>
+    <img src="{{ item.image | relative_url }}" alt="{{ item.name | escape }} - After Effects {% if item.collection == 'tutorials' %}tutorial{% else %}tool{% endif %} preview" width="1000" height="563" loading="lazy" decoding="async">
+    {%- if item.badge %}
+    <span class="media-price-badge badge-{{ item.badge_color | default: 'dark' }}">{{ item.badge }}</span>
+    {%- endif %}
+    {%- if has_video %}
+    <span class="media-play-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 10 6-10 6z"></path></svg></span>
+    {%- endif %}
+  </div>
+  <div class="card-body">
+    <h3 class="card-title"><a href="{{ href }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}>{{ item.name }}</a></h3>
+    <p class="card-description">{{ item.description }}</p>
+    <div class="card-actions">
+      {%- if item.collection == 'scripts' %}
+      <a class="card-btn btn-green" href="{{ item.download | relative_url }}" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+        <span>Download</span></a>
+      {%- endif %}
+      {%- if has_video %}
+      <button class="card-btn {% if item.collection == 'scripts' %}btn-dark{% else %}btn-purple{% endif %}" type="button" {{ player_attrs }}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 10 6-10 6z"/></svg>
+        <span>{% if item.collection == 'tutorials' %}Watch Tutorial{% elsif item.collection == 'scripts' %}Preview{% else %}Watch{% endif %}</span></button>
+      {%- endif %}
+      {%- if item.collection == 'scripts' %}
+      <a class="card-btn" href="{{ href }}">Details</a>
+      {%- elsif item.collection == 'tutorials' %}
+      <a class="card-btn" href="{{ href }}">Read</a>
+      {%- else %}
+      <a class="card-btn btn-dark" href="{{ href }}" target="_blank" rel="noopener">{{ item.button_text | default: 'Read More' }}</a>
+      {%- endif %}
+    </div>
+  </div>
+</article>

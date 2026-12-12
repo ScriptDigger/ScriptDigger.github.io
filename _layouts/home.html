@@ -1,0 +1,59 @@
+---
+layout: default
+---
+<section class="intro" aria-labelledby="page-title">
+  <p class="eyebrow">{{ page.eyebrow }}</p>
+  <h1 id="page-title">{{ page.headline }}</h1>
+  <p class="lead">{{ page.intro }}</p>
+</section>
+
+<section class="catalog-panel" aria-label="Resource catalog">
+  <div class="tabs-wrap">
+    <nav class="tabs" id="tabs" role="tablist" aria-label="Resource categories">
+      {%- for s in site.data.sections %}
+      <a class="tab" role="tab" id="tab-{{ s.id }}" href="#{{ s.id }}" aria-controls="{{ s.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">{{ s.name }}</a>
+      {%- endfor %}
+    </nav>
+  </div>
+
+  <div class="toolbar">
+    <label class="search-wrap">
+      <span class="sr-only">Search resources</span>
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+      <input id="search" class="search-input" type="search" placeholder="Search by name or description..." autocomplete="off">
+    </label>
+    <span id="result-count" class="result-count" aria-live="polite"></span>
+  </div>
+
+  {%- for s in site.data.sections %}
+  <section class="catalog-section" id="{{ s.id }}" role="tabpanel" aria-labelledby="tab-{{ s.id }}">
+    <div class="section-heading">
+      <img class="section-logo" src="{{ s.logo | relative_url }}" alt="" width="42" height="42">
+      <div class="w100">
+        <h2>{{ s.title }}</h2>
+        <p class="section-description">{{ s.subtitle }}</p>
+      </div>
+    </div>
+    {% include section-cards.html section_id=s.id %}
+  </section>
+  {%- endfor %}
+</section>
+
+<section class="help-section" aria-labelledby="help-title">
+  <p class="eyebrow">Help &amp; Tutorials</p>
+  <h2 id="help-title">Get the most out of your tools.</h2>
+  <p class="help-intro">{{ site.data.help.introduction }}</p>
+  <div class="tutorial-list">
+    {%- for t in site.data.help.links %}
+    <article class="tutorial">
+      <div class="tutorial-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 10 6-10 6z"></path></svg></div>
+      <div class="tutorial-content">
+        <h3 class="tutorial-title">{{ t.title }}</h3>
+        <p class="tutorial-description">{{ t.description }}</p>
+        <a class="tutorial-link" href="{{ t.url }}" target="_blank" rel="noopener">{{ t.button_text }}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="m20 4-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>

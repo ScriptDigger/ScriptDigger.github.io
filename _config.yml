@@ -1,0 +1,55 @@
+# ---------- Site identity ----------
+title: Script Digger
+tagline: Free After Effects Scripts, Tools & Tutorials
+description: >-
+  Download free Adobe After Effects scripts, creative tools and resources, and learn
+  with video tutorials. Easing, text replacing, markers, fonts, expressions and more.
+url: "https://scriptdigger.github.io"
+baseurl: ""
+lang: en
+locale: en_US
+author:
+  name: Blue Pixel Box
+logo: /assets/images/icon.jpg          # used by jekyll-seo-tag (Organization logo)
+image: /assets/images/script-digger.jpg # default social share image (1338x729)
+
+social:
+  name: Script Digger
+  links:
+    - https://www.youtube.com/@bluepixelbox
+    - https://elements.envato.com/user/BluePixelBox/video-templates
+
+webmaster_verifications:
+  google: QpGxhHHUKi-GLCGs-A-ZpWXnC-3yv_yP71Czl8H-7S0
+
+# ---------- Build ----------
+permalink: pretty
+markdown: kramdown
+plugins:            # all of these are supported by GitHub Pages
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+collections:
+  scripts:
+    output: true
+    permalink: /scripts/:name/
+  tutorials:
+    output: true
+    permalink: /tutorials/:name/
+
+defaults:
+  - scope: { path: "", type: scripts }
+    values: { layout: script, section: free-tools }
+  - scope: { path: "", type: tutorials }
+    values: { layout: tutorial, section: tutorials }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - ReadMe.md
+  - DEVELOPMENT.md
+  - assets/products/**/*.md
+  - vendor
+  - node_modules
+  - .sass-cache

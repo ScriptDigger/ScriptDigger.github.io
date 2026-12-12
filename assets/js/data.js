@@ -112,7 +112,38 @@ const data = [
     header_logo: "assets/images/box.png",
     title: "Free Tools for After Effects",
     subtitle: "Discover useful free scripts and tools to make your workflow easier.",
-    cards: [ {
+    cards: [
+      
+      {
+            name: "Template Swift Edit",
+            description: "Template Swift Edit is a free After Effects script that collects every editable part of a template (media, texts, colors and controls) into one panel, so you can customize any template in minutes.",
+            media_type: "image",
+            media_url: "assets/products/Template-Swift-Edit/Template-Swift-Edit.jpg",
+            badge_text: "FREE",
+            badge_color: "green-border",
+            buttons: [
+              {
+                button_text: "Download",
+                type: "link",
+                icon: "",
+                button_color: "green",
+                url: "assets/products/Template-Swift-Edit/Template-Swift-Edit.jsx",
+                modal_title: "",
+                modal_description: "",
+                modal_media_url: ""
+              },
+              {
+                button_text: "Preview",
+                type: "modal",
+                icon: "",
+                button_color: "dark",
+                url: "",
+                modal_title: "Template Swift Edit - Free After Effects Script",
+                modal_description: "Watch the tutorial video to learn how to use the Template Swift Edit script in Adobe After Effects.",
+                modal_media_url: "https://youtu.be/hbNNXk_LCzw"
+              }
+            ]
+          },{
             name: "Text Replacer",
             description: "A simple After Effects script to find and replace text in selected layers, selected compositions, or your entire project. Save time and automate repetitive text editing.",
             media_type: "image",
@@ -138,7 +169,7 @@ const data = [
                 url: "",
                 modal_title: "Text Replacer - Free After Effects Script",
                 modal_description: "Watch the tutorial video to learn how to use the Text Replacer script in Adobe After Effects.",
-                modal_media_url: "assets/products/Text-Replacer/Text-Replacer.mp4"
+                modal_media_url: "https://youtu.be/IslQROKMm_c"
               }
             ]
           },{

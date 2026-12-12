@@ -1,0 +1,9 @@
+{%- assign base = site.url | append: site.baseurl -%}
+{
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ base }}/" },
+    { "@type": "ListItem", "position": 2, "name": {{ include.parent_name | jsonify }}, "item": "{{ base }}{{ include.parent_url }}" },
+    { "@type": "ListItem", "position": 3, "name": {{ page.name | jsonify }}, "item": "{{ base }}{{ page.url }}" }
+  ]
+}

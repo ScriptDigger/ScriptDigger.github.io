@@ -1,0 +1,8 @@
+{%- comment -%} params: trail_name / trail_url (parent), current name = page.name {%- endcomment -%}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    <li><a href="{{ include.parent_url | relative_url }}">{{ include.parent_name }}</a></li>
+    <li aria-current="page">{{ page.name }}</li>
+  </ol>
+</nav>

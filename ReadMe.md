@@ -193,7 +193,7 @@ Project Font Changer allows users to search and replace fonts across a selected 
 `assets/products/Project-Font-Changer/Project-Font-Changer.jsx`
 
 **Preview image:**  
-`assets/products/Project-Font-Changer/Project-Font-Changer.png`
+`assets/products/Project-Font-Changer/Project-Font-Changer.jpg`
 
 ---
 
@@ -214,7 +214,7 @@ Comps List Renamer allows users to quickly export and edit selected After Effect
 `assets/products/Comps-List-Renamer/Comps-List-Renamer.jsx`
 
 **Preview image:**  
-`assets/products/Comps-List-Renamer/Comps-List-Renamer.png`
+`assets/products/Comps-List-Renamer/Comps-List-Renamer.jpg`
 
 ---
 
@@ -234,7 +234,7 @@ Fix All Expression refreshes expressions across all compositions and layers in a
 `assets/products/Fix-All-Expression/Fix-All-Expression.jsx`
 
 **Preview image:**  
-`assets/products/Fix-All-Expression/Fix-All-Expression.png`
+`assets/products/Fix-All-Expression/Fix-All-Expression.jpg`
 
 ---
 
@@ -255,7 +255,7 @@ Convert Orientation to Rotation converts 3D Layer Orientation into X, Y, and Z R
 `assets/products/Convert-Orientation-to-Rotation/Convert-Orientation-to-Rotation.jsx`
 
 **Preview image:**  
-`assets/products/Convert-Orientation-to-Rotation/Convert-Orientation-to-Rotation.png`
+`assets/products/Convert-Orientation-to-Rotation/Convert-Orientation-to-Rotation.jpg`
 
 ---
 
@@ -276,7 +276,7 @@ Selected Layer Names allows users to quickly view, edit, and rename multiple sel
 `assets/products/Selected-Layer-Names/Selected-Layer-Names.jsx`
 
 **Preview image:**  
-`assets/products/Selected-Layer-Names/Selected-Layer-Names.png`
+`assets/products/Selected-Layer-Names/Selected-Layer-Names.jpg`
 
 ---
 

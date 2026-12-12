@@ -1,0 +1,16 @@
+# Tabs on the home page, in order. Items join a tab with `section: <id>` in their front matter.
+- id: products
+  name: Products
+  logo: /assets/images/AE.png
+  title: Tools & Products for After Effects
+  subtitle: Explore creative tools and resources designed to improve your workflow.
+- id: free-tools
+  name: Free Tools
+  logo: /assets/images/box.png
+  title: Free Tools for After Effects
+  subtitle: Discover useful free scripts and tools to make your workflow easier.
+- id: tutorials
+  name: Tutorials
+  logo: /assets/images/video.webp
+  title: Learn with Tutorials
+  subtitle: Follow step-by-step guides, learn new techniques, and get more out of your tools.

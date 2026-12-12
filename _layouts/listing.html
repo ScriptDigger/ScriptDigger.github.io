@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{{ '/' | relative_url }}">Home</a></li><li aria-current="page">{{ page.headline }}</li></ol></nav>
+<section class="intro">
+  <p class="eyebrow">{{ page.eyebrow }}</p>
+  <h1>{{ page.headline }}</h1>
+  <p class="lead">{{ page.intro }}</p>
+</section>
+{% include section-cards.html section_id=page.section_id %}
+{{ content }}

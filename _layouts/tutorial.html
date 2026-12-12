@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% include breadcrumbs.html parent_name="Tutorials" parent_url="/tutorials/" %}
+<article>
+  <header class="intro">
+    <p class="eyebrow">{{ page.category | default: "Video Tutorial" }}</p>
+    <h1>{{ page.name }}</h1>
+    <p class="lead">{{ page.description }}</p>
+  </header>
+  <div class="page-body">
+    {% include video-embed.html youtube=page.youtube short=page.youtube_short file=page.video_file poster=page.image title=page.name %}
+    {{ content }}
+    {%- if page.related_url %}
+    <p><a class="card-btn btn-dark" href="{{ page.related_url }}" target="_blank" rel="noopener">{{ page.related_text | default: "Learn more" }}</a></p>
+    {%- endif %}
+  </div>
+</article>

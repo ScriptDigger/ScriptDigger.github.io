@@ -1,6 +1,6 @@
 # Advanced Property Randomizer
 
-![Ae Script Free Download](https://ScriptDigger.github.io/assets/products/property-randomizer/property-randomizer.jpg)
+![Ae Script Free Download](https://ScriptDigger.github.io/assets/products/Property-Randomizer/property-randomizer.jpg)
 
 ## What Is It?
 

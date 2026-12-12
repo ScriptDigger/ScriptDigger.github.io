@@ -1,0 +1,15 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- comment -%} Needed so embedded YouTube players receive a Referer (prevents "Error 153"). {%- endcomment %}
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#ffffff">
+{% seo %}
+<link rel="icon" type="image/jpeg" href="{{ '/assets/images/icon.jpg' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/images/icon.jpg' | relative_url }}">
+<link rel="preconnect" href="https://i.ytimg.com" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/base.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/layout.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/player.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/pages.css' | relative_url }}">
+{% include schema.html %}

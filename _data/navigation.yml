@@ -1,0 +1,4 @@
+- { title: Products,      url: /#products }
+- { title: Free Scripts,  url: /scripts/ }
+- { title: Tutorials,     url: /tutorials/ }
+- { title: YouTube,       url: "https://www.youtube.com/@bluepixelbox", external: true }
